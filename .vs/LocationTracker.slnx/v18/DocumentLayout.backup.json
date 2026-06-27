@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\LocationTracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB6752A5-48D5-41E9-85CA-5B7BC96D3BDD}|LocationTracker\\LocationTracker.csproj|c:\\users\\hp\\source\\repos\\locationtracker\\locationtracker\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB6752A5-48D5-41E9-85CA-5B7BC96D3BDD}|LocationTracker\\LocationTracker.csproj|solutionrelative:locationtracker\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB6752A5-48D5-41E9-85CA-5B7BC96D3BDD}|LocationTracker\\LocationTracker.csproj|c:\\users\\hp\\source\\repos\\locationtracker\\locationtracker\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CB6752A5-48D5-41E9-85CA-5B7BC96D3BDD}|LocationTracker\\LocationTracker.csproj|solutionrelative:locationtracker\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LocationTracker\\LocationTracker\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "LocationTracker\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LocationTracker\\LocationTracker\\MainPage.xaml.cs",
+              "RelativeToolTip": "LocationTracker\\MainPage.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwCEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T17:39:48.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\LocationTracker\\LocationTracker\\MainPage.xaml",
+              "RelativeDocumentMoniker": "LocationTracker\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\LocationTracker\\LocationTracker\\MainPage.xaml",
+              "RelativeToolTip": "LocationTracker\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-24T17:34:26.866Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
